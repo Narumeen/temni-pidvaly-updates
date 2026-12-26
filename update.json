@@ -1,0 +1,19 @@
+{
+    "number":  6,
+    "version":  "0.6",
+    "engine":  "4.8",
+    "needs":  0,
+    "file":  "packs/6.pck",
+    "size":  1916896,
+    "sha256":  "fb8b743d3c3c7bac9c2549164def3543120f0a9ab65f980263c2b7351d81eafb",
+    "autoloads":  {
+                      "Updater":  "*res://updater.gd",
+                      "Settings":  "*res://settings.gd",
+                      "Sound":  "*res://sound.gd",
+                      "Net":  "*res://net.gd"
+                  },
+    "notes":  {
+                  "uk":  "Пробне оновлення: перевіряємо, що гра оновлюється сама. Після перезапуску внизу меню буде «Версія 0.6».",
+                  "en":  "Test update: checking that the game updates itself. After the restart the menu shows \"Version 0.6\"."
+              }
+}
